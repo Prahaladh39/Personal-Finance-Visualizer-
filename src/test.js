@@ -19,7 +19,8 @@ async function connectToDatabase() {
     console.log("✅ MongoDB Connected successfully");
   } catch (error) {
     console.error("❌ MongoDB Connection Failed:", error.message);
-    process.exit(1); // Stop app if DB fails
+    process.exit(1);
+    console.log("this is another test")// Stop app if DB fails
   }
 }
 
