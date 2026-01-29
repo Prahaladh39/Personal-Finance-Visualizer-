@@ -79,6 +79,7 @@ function startServer() {
       res.statusCode = 404;
       res.end("Not Found");
     }
+    console.log("this is another test name")
 
   });
 
